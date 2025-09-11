@@ -22,5 +22,5 @@ It allows you to **write, save, search, and auto-save notes** seamlessly with a 
 
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/your-username/note-forge.git
+   git clone https://github.com/Shahid-Ali-Dev/Note-Forge.git
    cd note-forge
